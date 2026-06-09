@@ -8,10 +8,6 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/preetham92?label=Follow&style=social)](https://github.com/preetham92)
-&nbsp;
-[![Profile Views](https://komarev.com/ghpvc/?username=preetham92&color=7C3AED&style=flat-square&label=Profile+Views)](https://github.com/preetham92)
-
 </div>
 
 ---
@@ -183,22 +179,6 @@ I'm a full-stack engineer who skews heavily into AI/ML. I build things end-to-en
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=preetham92&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=7C3AED&icon_color=6EE7F7&text_color=c9d1d9" height="180" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=preetham92&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=c9d1d9&langs_count=8" height="180" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=preetham92&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=6EE7F7&currStreakLabel=7C3AED" height="180" />
-
-</div>
-
----
-
 ## 💡 What I'm Good At
 
 ```
@@ -226,6 +206,25 @@ I'm a full-stack engineer who skews heavily into AI/ML. I build things end-to-en
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/preetham92)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:www.linkedin.com/in/s-preetham29)
+
+</div>
+
+---
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=preetham92&theme=tokyonight" height="180" />
+&nbsp;&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=preetham92&theme=tokyonight" height="180" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=preetham92&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=6EE7F7&currStreakLabel=7C3AED" height="180" />
+
+[![GitHub followers](https://img.shields.io/github/followers/preetham92?label=Follow&style=social)](https://github.com/preetham92)
+&nbsp;
+[![Profile Views](https://komarev.com/ghpvc/?username=preetham92&color=7C3AED&style=flat-square&label=Profile+Views)](https://github.com/preetham92)
 
 </div>
 
