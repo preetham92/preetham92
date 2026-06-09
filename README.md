@@ -203,9 +203,9 @@ I'm a full-stack engineer who skews heavily into AI/ML. I build things end-to-en
 
 [![GitHub](https://img.shields.io/badge/GitHub-preetham92-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/preetham92)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/preetham92)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/s-preetham92)
 &nbsp;
-[![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:www.linkedin.com/in/s-preetham29)
+[![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:preetham92.official@gmail.com)
 
 </div>
 
